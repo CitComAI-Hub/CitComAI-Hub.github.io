@@ -1559,6 +1559,9 @@ footer .footer-tagline img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  /* an inline-flex box sits on the baseline of its first item, which in a button
+     with an icon is the icon: buttons side by side were then 1.6 px apart */
+  vertical-align: middle;
   gap: var(--cc-icon-gap);
   padding: 0.6rem 1.2rem;
   border: 1px solid var(--cc-ink);

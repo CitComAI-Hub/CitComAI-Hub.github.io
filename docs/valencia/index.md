@@ -25,14 +25,16 @@ The steps were:
 
 ## Data in the data space
 
-The Ajuntament offers four datasets in the [marketplace](../marketplace/index.md), one offer each, all as NGSI-LD with [Smart Data Models](../toolbox/smart_data_models.md):
+The Ajuntament offers six datasets in the [marketplace](../marketplace/index.md), one offer each, all as NGSI-LD with [Smart Data Models](../toolbox/smart_data_models.md):
 
 | Dataset | Entity type | Source | Endpoint path | Category |
 |---|---|---|---|---|
 | Waste containers | [`WasteContainer`](https://github.com/smart-data-models/dataModel.WasteManagement/tree/master/WasteContainer) | VLCi, through Lepus | `/lepus/ngsi-ld` | Waste management |
 | Air quality | [`AirQualityObserved`](https://github.com/smart-data-models/dataModel.Environment/tree/master/AirQualityObserved) | VLCi, through Lepus | `/lepus/ngsi-ld` | Environment |
-| Traffic flow | [`TrafficFlowObserved`](https://github.com/smart-data-models/dataModel.Transportation/tree/master/TrafficFlowObserved) | VLCi, through Lepus | `/lepus/ngsi-ld` | Mobility |
+| Traffic flow | [`TrafficFlowObserved`](https://github.com/smart-data-models/dataModel.Transportation/tree/master/TrafficFlowObserved) | Road sections: VLCi, through Lepus. Measuring points, with their position and direction of travel: open data | `/lepus/ngsi-ld` and `/ngsi-ld` | Mobility |
 | Traffic state | `TrafficState` | VLCi open data | `/ngsi-ld` | Mobility |
+| Traffic signals | [`Device`](https://github.com/smart-data-models/dataModel.Device/tree/master/Device) | Open data | `/ngsi-ld` | Mobility |
+| Points of interest | [`PointOfInterest`](https://github.com/smart-data-models/dataModel.PointOfInterest) | Built by VRAIN from open data | `/ngsi-ld` | Tourism |
 
 The endpoints are under `https://apisix-townhall-vlc.citcom-vrain-dataspace.eu`. Each offer gives access to its entity type only, with a `MachineCredential`. To use them, follow [Use data from your code](../guides/consume_data.md).
 
@@ -117,9 +119,14 @@ In other words, in the EDC data space the access control between consumers happe
 
 ## Who uses this data
 
-| Service | Provider | What it does |
+Four services of VRAIN read this data through the data space. Other organisations can use them from the marketplace, logging in with a wallet.
+
+| Service | Data it reads | What it does |
 |---|---|---|
-| [MIAIS Waste Collection](../miais/index.md) | VRAIN | Plans waste collection routes from the filling level of the Valencia containers. It reads the containers through the data space, and other organisations can use it by logging in with a wallet. |
+| [MIAIS Waste Collection](../miais/index.md) | Waste containers | Plans waste collection routes from the filling level of the containers. |
+| Container Location Optimizer | Waste containers | Proposes where to place used-oil containers so that each serves a fair share of people, who then walk less. |
+| Tourism Recommender | Points of interest | Recommends places to visit to each tourist, from the first session. |
+| [Urban Mobility Digital Twin](../urban_mobility/index.md) | Traffic flow (measuring points) | Simulates the traffic of a zone of the city with the [EU LDT Toolbox](../toolbox/eu_ldt_toolbox.md), recalibrated every 15 minutes, and lets you test street closures. |
 
 ## Do the same in your city
 
