@@ -9,10 +9,6 @@ description: "The European Commission's toolbox for local digital twins, and how
 
 The **EU LDT Toolbox** is a set of open-source tools for building **local digital twins** (LDTs) of cities. The European Commission (DG CNECT) commissioned it so that cities could adopt digital twins more easily, on European standards: NGSI-LD, Smart Data Models and data spaces. Its code is public under the EUPL-1.2 licence. When the contract ends, it is to be handed over to the European digital infrastructure consortium for local digital twins (the LDT CitiVerse EDIC).
 
-!!! note "Not the LDT Toolkit"
-
-    The [LDT Toolkit](ldt_toolkit.md) in this toolbox is a different thing: a demonstrator built by the Luxembourg TEF site for its electromobility twin.
-
 ## What is in it
 
 Most tools wrap existing open-source software with their own interface and a shared login.

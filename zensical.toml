@@ -92,7 +92,7 @@ nav = [
       { "AI Toolkit" = "toolbox/ai_toolkit.md" },
       { "AI Logging Monitor" = "toolbox/ai_logging_monitor.md" },
       { "MIMs Toolkit" = "toolbox/mims_toolkit.md" },
-      { "LDT Toolkit" = "toolbox/ldt_toolkit.md" },
+      { "LDT Demonstrator (Luxembourg)" = "toolbox/ldt_demonstrator.md" },
       { "FIWARE IoT Agent" = "toolbox/iot_agent.md" },
       { "Other tools" = "toolbox/other_toolkit.md" },
     ] },
@@ -311,6 +311,7 @@ width = "100%"
 
 # Old URLs of the site, so that external links keep working
 [project.plugins.redirects.redirect_maps]
+"toolbox/ldt_toolkit.md" = "toolbox/ldt_demonstrator.md"
 "welcome.md" = "getting_started/index.md"
 "getting_started/nodes_countries.md" = "tef/index.md"
 "getting_started/data_spaces/fundaments_deployment.md" = "getting_started/data_spaces.md"

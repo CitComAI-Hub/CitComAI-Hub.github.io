@@ -54,7 +54,7 @@ Built something that helps CitCom partners? [Propose your tool with a pull reque
   <li><a href="ai_toolkit/"><strong>AI Toolkit</strong><span>Frameworks and projects to build and manage AI services</span></a></li>
   <li><a href="ai_logging_monitor/"><strong>AI Logging Monitor</strong><span>Log and monitor the behaviour of an AI system</span></a></li>
   <li><a href="mims_toolkit/"><strong>MIMs Toolkit</strong><span>Tools to comply with the OASC Minimal Interoperability Mechanisms</span></a></li>
-  <li><a href="ldt_toolkit/"><strong>LDT Toolkit</strong><span>The Luxembourg TEF site's demonstrator of an interoperable local digital twin</span></a></li>
+  <li><a href="ldt_demonstrator/"><strong>LDT Demonstrator (Luxembourg)</strong><span>The Luxembourg TEF site's demonstrator of an interoperable local digital twin</span></a></li>
   <li><a href="iot_agent/"><strong>FIWARE IoT Agent</strong><span>An experiment: NGSI-v2 to NGSI-LD through subscriptions</span></a></li>
   <li><a href="other_toolkit/"><strong>Other tools</strong><span>Grafana plugin, NGSI-LD clients and more</span></a></li>
 </ul>

@@ -1,16 +1,12 @@
 ---
-title: LDT Toolkit
-description: "A deployable demonstrator of interoperable, AI-ready local digital twins."
+title: "LDT Demonstrator (Luxembourg)"
+description: "The Luxembourg TEF site's deployable demonstrator of an interoperable, AI-ready local digital twin."
 ---
 
-# LDT Toolkit
-
-!!! note "Not the EU LDT Toolbox"
-
-    This page is about the demonstrator of the Luxembourg TEF site. For the European Commission's toolbox for local digital twins, see [EU LDT Toolbox](eu_ldt_toolbox.md).
+# LDT Demonstrator (Luxembourg)
 
 ## LDT Demonstrator
-The LDT Toolkit is not merely a collection of tools but a deployable demonstrator that integrates various open-source components to showcase advancements in interoperability, AI-readiness, and the practical implementation of Local Digital Twins (LDTs) in real-world scenarios.
+The LDT Demonstrator of the Luxembourg TEF site is not merely a collection of tools but a deployable demonstrator that integrates various open-source components to showcase advancements in interoperability, AI-readiness, and the practical implementation of Local Digital Twins (LDTs) in real-world scenarios.
 
 ### Introduction
 In the context of task 3.2, and more precisely related to the gap analysis performed by the Luxembourg TEF site, an evolution of its electromobility Local Digital Twin (LDT) is planned. This effort will culminate in the development of an LDT demonstrator which will be made available to showcase advancements in interoperability and AI-readiness.
