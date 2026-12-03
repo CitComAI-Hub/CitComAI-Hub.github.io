@@ -33,6 +33,12 @@ description: "The open-source tools used in the CitCom.ai Data Space."
     <p class="cc-tool__links"><a class="cc-tool__go" href="ngsi_ld/">Read the guide</a><a class="cc-tool__ext" href="https://github.com/RWTH-EBC/FiLiP" target="_blank" rel="noopener">GitHub</a></p>
   </article>
   <article class="cc-tool">
+    <h3>EU LDT Toolbox</h3>
+    <p class="cc-tool__meta">For local digital twins<br>European Commission</p>
+    <p>Models and tools for city digital twins. Run a model as a service that reads its data through the data space.</p>
+    <p class="cc-tool__links"><a class="cc-tool__go" href="eu_ldt_toolbox/">Read the guide</a><a class="cc-tool__ext" href="https://code.europa.eu/ldt-toolbox" target="_blank" rel="noopener">Source code</a></p>
+  </article>
+  <article class="cc-tool">
     <h3>Smart Data Models</h3>
     <p class="cc-tool__meta">For data providers</p>
     <p>The shared vocabulary of city data: entity types, attributes and units that every city reads the same way.</p>
@@ -48,7 +54,7 @@ Built something that helps CitCom partners? [Propose your tool with a pull reque
   <li><a href="ai_toolkit/"><strong>AI Toolkit</strong><span>Frameworks and projects to build and manage AI services</span></a></li>
   <li><a href="ai_logging_monitor/"><strong>AI Logging Monitor</strong><span>Log and monitor the behaviour of an AI system</span></a></li>
   <li><a href="mims_toolkit/"><strong>MIMs Toolkit</strong><span>Tools to comply with the OASC Minimal Interoperability Mechanisms</span></a></li>
-  <li><a href="ldt_toolkit/"><strong>LDT Toolkit</strong><span>A deployable demonstrator of interoperable local digital twins</span></a></li>
+  <li><a href="ldt_toolkit/"><strong>LDT Toolkit</strong><span>The Luxembourg TEF site's demonstrator of an interoperable local digital twin</span></a></li>
   <li><a href="iot_agent/"><strong>FIWARE IoT Agent</strong><span>An experiment: NGSI-v2 to NGSI-LD through subscriptions</span></a></li>
   <li><a href="other_toolkit/"><strong>Other tools</strong><span>Grafana plugin, NGSI-LD clients and more</span></a></li>
 </ul>

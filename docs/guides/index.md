@@ -29,7 +29,7 @@ flowchart LR
 
     Follow the first three guides. Nothing to deploy: the onboarding portal gives your organisation everything it needs.
 
-Two worked examples put the guides together: [MIAIS](../miais/index.md), an AI service that goes from a custom integration to a data space service, and [Valencia](../valencia/index.md), a city that offers its existing platform as a data provider.
+Three worked examples put the guides together: [MIAIS](../miais/index.md), an AI service that goes from a custom integration to a data space service; [Valencia](../valencia/index.md), a city that offers its existing platform as a data provider; and the [Urban Mobility Digital Twin](../urban_mobility/index.md), a model of the EU LDT Toolbox that runs as a service on another participant's data.
 
 !!! tip "New to data spaces?"
 

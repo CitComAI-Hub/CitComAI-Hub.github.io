@@ -78,6 +78,7 @@ nav = [
     { "Publish a web service" = "guides/publish_service.md" },
     { "Example: MIAIS, an AI service" = "miais/index.md" },
     { "Example: Valencia, a city platform" = "valencia/index.md" },
+    { "Example: a local digital twin" = "urban_mobility/index.md" },
   ] },
   { "Toolbox" = [
     "toolbox/index.md",
@@ -86,6 +87,7 @@ nav = [
     { "ds-consumer-auth" = "toolbox/ds_consumer_auth.md" },
     { "Wallets" = "toolbox/wallets.md" },
     { "Smart Data Models" = "toolbox/smart_data_models.md" },
+    { "EU LDT Toolbox" = "toolbox/eu_ldt_toolbox.md" },
     { "More tools" = [
       { "AI Toolkit" = "toolbox/ai_toolkit.md" },
       { "AI Logging Monitor" = "toolbox/ai_logging_monitor.md" },
